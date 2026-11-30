@@ -10,13 +10,6 @@
   </ul>
 </div>
 
-<!--- contact badges -->
-<p align="center">
-  <a href="https://linkedin.com/in/van-linh-truong-dang-491189274"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/vanlinhtruongdang/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <a href="https://www.instagram.com/vanlinhtruongdang"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-</p>
-
 <!--h2 without bottom border-->
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&color=7AA2F7&size=24&center=true&vCenter=true&width=600&height=60&lines=AI+Engineer+%40+FPT+Automotive;LLM+Systems+%E2%80%A2+RAG+%E2%80%A2+Computer+Vision;Persist+Without+Fear+of+Failure" alt="Typing SVG"></a>
@@ -25,14 +18,12 @@
 <!--- about me -->
 ### About me
 
-<img align="right" width="300" src="assets/coding.gif" alt="coding">
+<img align="right" width="220" src="assets/coding.gif" alt="coding">
 
-- **AI Engineer @ FPT Automotive (FA.AI)**: LLM agents & knowledge systems for automotive software
-- Building multi-agent workflows, document extraction, RAG / GraphRAG with source citations
-- Previously built chat & voice assistants (LiveKit, Deepgram) and real-estate / admissions chatbots
-- Former researcher at the **Intelligent Edge Computing** group: lightweight vision models on Jetson Nano & Raspberry Pi
+- **AI Engineer @ FPT Automotive (FA.AI)**: LLM agents, RAG / GraphRAG and knowledge systems
+- Previously built chat & voice assistants and multi-agent chatbots
+- Former researcher at the **Intelligent Edge Computing** group: lightweight vision models for edge devices
 - B.Eng. Data Communication & Computer Network, **UIT – VNUHCM**
-- Ho Chi Minh City, Viet Nam
 - Most of my work lives in private company repos
 
 <br clear="right"/>
@@ -65,30 +56,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readm-git-186505-van-linh-truong-dangs-projects-762f2e0a.vercel.app/api/top-langs/?username=vanlinhtruongdang&layout=compact&hide_border=true&theme=tokyonight" />
     <img height="165" alt="Top languages" src="https://github-readm-git-186505-van-linh-truong-dangs-projects-762f2e0a.vercel.app/api/top-langs/?username=vanlinhtruongdang&layout=compact&hide_border=true" />
   </picture>
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vanlinhtruongdang&hide_border=true&theme=tokyonight" />
-    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=vanlinhtruongdang&hide_border=true&theme=default" />
-  </picture>
-</p>
-
-<!--- pinned repos -->
-### Public projects
-
-<p align="center">
-  <a href="https://github.com/vanlinhtruongdang/ai-engineering-fast-api-template">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readm-git-186505-van-linh-truong-dangs-projects-762f2e0a.vercel.app/api/pin/?username=vanlinhtruongdang&repo=ai-engineering-fast-api-template&hide_border=true&theme=tokyonight" />
-      <img alt="ai-engineering-fast-api-template" src="https://github-readm-git-186505-van-linh-truong-dangs-projects-762f2e0a.vercel.app/api/pin/?username=vanlinhtruongdang&repo=ai-engineering-fast-api-template&hide_border=true" />
-    </picture>
-  </a>
-  <a href="https://github.com/vanlinhtruongdang/PoseTracking">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readm-git-186505-van-linh-truong-dangs-projects-762f2e0a.vercel.app/api/pin/?username=vanlinhtruongdang&repo=PoseTracking&hide_border=true&theme=tokyonight" />
-      <img alt="PoseTracking" src="https://github-readm-git-186505-van-linh-truong-dangs-projects-762f2e0a.vercel.app/api/pin/?username=vanlinhtruongdang&repo=PoseTracking&hide_border=true" />
-    </picture>
-  </a>
 </p>
 
 ### Tech stack
